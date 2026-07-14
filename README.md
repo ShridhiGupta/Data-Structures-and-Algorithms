@@ -1,4 +1,4 @@
-# 📚 Data Structures and Algorithms
+# Data Structures and Algorithms
 
 ![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Java](https://img.shields.io/badge/Java-17-orange.svg)

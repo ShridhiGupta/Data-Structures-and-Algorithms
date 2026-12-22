@@ -65,6 +65,5 @@ class BinaryTree {
         tree.populate(sc);
         System.out.println("Binary Tree Structure:");
         tree.display();
-    }
-        
+    }   
 }

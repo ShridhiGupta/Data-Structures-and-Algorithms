@@ -3,6 +3,5 @@ public class DataTypes {
         byte x = 127;
         x += 1;
         System.out.println(x);
-
     }
 }

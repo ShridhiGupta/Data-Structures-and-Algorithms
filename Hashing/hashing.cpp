@@ -8,7 +8,6 @@ int main(){
     for(int i=0;i<n;i++)
         cin>>arr[i];
     
-    // pre compute
     int hash[13] = {0};
     for(int i=0;i<n;i++){
        hash[arr[i]] += 1; 

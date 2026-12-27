@@ -18,7 +18,7 @@ int main(){
     while(q--){
         int num;
         cin>>num;
-        // fetch
+        
         cout<<hash[num]<<endl;
     }
     return 0;
